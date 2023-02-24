@@ -1,3 +1,2 @@
-
 ## General Architecture
-![architecture](https://user-images.githubusercontent.com/52933829/221107373-e53af02d-760b-4f70-81eb-d2a1a7373e97.png)
+![architecture drawio](https://user-images.githubusercontent.com/52933829/221107592-cf6f8380-3125-49b2-8972-450029477c99.png)
